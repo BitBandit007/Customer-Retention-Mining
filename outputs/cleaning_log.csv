@@ -1,0 +1,9 @@
+Step,Rows left,Rows removed
+0. Raw data,541909,0
+1. Drop missing CustomerID,406829,135080
+2. Drop missing Description,406829,0
+3. Remove cancelled invoices,397924,8905
+4. Remove Quantity/UnitPrice <= 0,397884,40
+5. Remove non-product stock codes,396337,1547
+6. Drop duplicate rows,391150,5187
+"7. Trim outliers (Qty>504, Price>34.95)",390393,757
